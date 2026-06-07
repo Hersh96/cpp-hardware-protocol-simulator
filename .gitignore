@@ -1,0 +1,31 @@
+# Compiled binaries
+simulator
+simulator.exe
+*.o
+*.out
+
+# Build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary scripts
+_push.sh
+_init.ps1
+
+# Office documents
+*.docx
+*.doc
